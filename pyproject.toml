@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "assayfit"
+version = "0.6.0"
+description = "Dose-response curve fitting (3PL/4PL/5PL) for plate assays. Stdlib-only."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Sri Gorantla" }]
+keywords = ["assay", "dose-response", "ec50", "ic50", "plate", "lims", "pharmacology"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+assayfit = "assayfit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sriranga13/assayfit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
